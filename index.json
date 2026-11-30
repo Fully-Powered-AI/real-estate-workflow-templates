@@ -36,6 +36,14 @@
       "directory": "https://fullypowered.ai/workflows/rent-roll-to-lease-abstract-match/"
     },
     {
+      "id": "title-commitment-open-items-list",
+      "name": "Title commitment open-items list",
+      "version": "0.1.0",
+      "summary": "When the title commitment arrives for a purchase or refinance, the closing coordinator gets one open-items list: each requirement in plain words with its usual supplier, date and status, each exception flagged for the title company or an attorney, and every clash with the closing date.",
+      "path": "title-commitment-open-items-list/",
+      "directory": "https://fullypowered.ai/workflows/title-commitment-open-items-list/"
+    },
+    {
       "id": "transaction-deadline-check",
       "name": "Transaction deadline check",
       "version": "0.1.0",

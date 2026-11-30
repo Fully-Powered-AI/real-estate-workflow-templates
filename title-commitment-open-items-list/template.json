@@ -1,0 +1,46 @@
+{
+  "id": "title-commitment-open-items-list",
+  "name": "Title commitment open-items list",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "When the title commitment arrives for a purchase or refinance, the closing coordinator gets one open-items list: each requirement in plain words with its usual supplier, date and status, each exception flagged for the title company or an attorney, and every clash with the closing date.",
+  "directory": "https://fullypowered.ai/workflows/title-commitment-open-items-list/",
+  "primary_function": "functions/operations-and-process-improvement",
+  "functions": [
+    "functions/operations-and-process-improvement",
+    "functions/project-and-delivery"
+  ],
+  "industries": [
+    "industries/real-estate",
+    "industries/finance-and-investment"
+  ],
+  "situations": [
+    "situations/growth-and-scaling",
+    "situations/established-businesses"
+  ],
+  "related": [
+    "transaction-deadline-check",
+    "property-diligence-index",
+    "client-document-request-tracker"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-11-30",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-11-30",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own method for turning a title commitment's Schedule B into a closing coordinator's open-items list."
+    }
+  ]
+}
